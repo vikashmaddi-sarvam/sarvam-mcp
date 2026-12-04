@@ -259,6 +259,11 @@ class SarvamClient:
         metrics.status_code = response.status_code
 
         if response.is_success:
+            # A success with no body (204, or an empty 200 such as
+            # DELETE /voices/delete/{id}) carries nothing to parse, whatever
+            # its Content-Type says.
+            if not response.content:
+                return None, metrics
             content_type = response.headers.get("content-type", "")
             if "application/json" in content_type:
                 return response.json(), metrics

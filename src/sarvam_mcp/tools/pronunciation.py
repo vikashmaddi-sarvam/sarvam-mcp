@@ -98,6 +98,7 @@ def register(mcp: FastMCP) -> None:
             )
             metrics.merge(call)
         return {
+            "dictionary_id": payload.get("dictionary_id") if isinstance(payload, dict) else None,
             "raw": payload,
             "observability": metrics.to_response_block(),
         }

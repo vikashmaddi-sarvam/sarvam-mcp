@@ -1,5 +1,7 @@
 # sarvam-mcp
 
+<!-- mcp-name: io.github.sarvamai/sarvam-mcp -->
+
 Official Sarvam MCP server. Exposes the Sarvam Model APIs — STT, TTS, Dictate, Instant Voice Cloning, Translate, Transliterate, Language ID, chat LLMs (Sarvam-105B plus open-weight Token Factory models via Chat V2), the Responses API, Document Intelligence, Document Translation, Dubbing, Prism Decisions and Pronunciation Dictionaries — as first-class MCP tools so any MCP-aware client (Claude Desktop, Claude Code, Cursor, Windsurf, Zed) can call Sarvam with zero boilerplate.
 
 Cross-platform Python package: **macOS, Windows, and Linux** (Python 3.11+).
